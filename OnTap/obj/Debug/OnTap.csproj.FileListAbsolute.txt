@@ -1,0 +1,13 @@
+D:\NAM3\Lap_Trinh_Truc_Quan\ThucHanh_Lop\SQL\OnTap\bin\Debug\OnTap.exe.config
+D:\NAM3\Lap_Trinh_Truc_Quan\ThucHanh_Lop\SQL\OnTap\bin\Debug\OnTap.exe
+D:\NAM3\Lap_Trinh_Truc_Quan\ThucHanh_Lop\SQL\OnTap\bin\Debug\OnTap.pdb
+D:\NAM3\Lap_Trinh_Truc_Quan\ThucHanh_Lop\SQL\OnTap\obj\Debug\OnTap.csproj.AssemblyReference.cache
+D:\NAM3\Lap_Trinh_Truc_Quan\ThucHanh_Lop\SQL\OnTap\obj\Debug\OnTap.Form1.resources
+D:\NAM3\Lap_Trinh_Truc_Quan\ThucHanh_Lop\SQL\OnTap\obj\Debug\OnTap.Properties.Resources.resources
+D:\NAM3\Lap_Trinh_Truc_Quan\ThucHanh_Lop\SQL\OnTap\obj\Debug\OnTap.csproj.GenerateResource.cache
+D:\NAM3\Lap_Trinh_Truc_Quan\ThucHanh_Lop\SQL\OnTap\obj\Debug\OnTap.csproj.CoreCompileInputs.cache
+D:\NAM3\Lap_Trinh_Truc_Quan\ThucHanh_Lop\SQL\OnTap\obj\Debug\OnTap.exe
+D:\NAM3\Lap_Trinh_Truc_Quan\ThucHanh_Lop\SQL\OnTap\obj\Debug\OnTap.pdb
+D:\NAM3\Lap_Trinh_Truc_Quan\ThucHanh_Lop\SQL\OnTap\obj\Debug\OnTap.exe.config
+D:\NAM3\Lap_Trinh_Truc_Quan\ThucHanh_Lop\SQL\OnTap\obj\Debug\OnTap.Danhmuc.frmChatLieu.resources
+D:\NAM3\Lap_Trinh_Truc_Quan\ThucHanh_Lop\SQL\OnTap\obj\Debug\OnTap.Danhmuc.frmDangNhap.resources
